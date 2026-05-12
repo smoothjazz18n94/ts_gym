@@ -33,7 +33,7 @@ export default function CheckInPage() {
         <div><h1 className="font-display text-2xl font-bold">Check-In</h1>
           <p className="text-sm mt-1" style={{ color: 'var(--text3)' }}>Scan QR code or enter member ID</p></div>
       </div>
-      <div className="grid grid-cols-2 gap-6">
+      <div className="grid grid-cols-1 lg:grid-cols-2 gap-6">
         <div>
           <div className="card mb-4">
             <div className="flex items-center justify-between mb-4">
